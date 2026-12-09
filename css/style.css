@@ -146,7 +146,13 @@ img { max-width: 100%; display: block; }
 
 /* ===== Prose / content ===== */
 .prose { max-width: 760px; }
-.prose p { color: #33404d; font-size: 1.05rem; }
+.prose p, .prose li { color: #33404d; font-size: 1.05rem; }
+.legal h2, .legal h3 { color: var(--navy); }
+.legal h2 { font-size: 1.5rem; margin: 2.4rem 0 .6rem; }
+.legal h3 { font-size: 1.1rem; margin: 1.6rem 0 .4rem; }
+.legal ul { padding-left: 1.2rem; }
+.legal li { margin-bottom: .4rem; }
+.legal a { color: var(--navy); text-decoration: underline; }
 .lead-para { font-size: 1.18rem; color: var(--navy); font-weight: 500; }
 
 /* Two-column alternating content rows */
